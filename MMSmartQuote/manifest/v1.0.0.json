@@ -1,0 +1,578 @@
+{
+"MMSmartQuote.exe": {
+"hash": "7b8542cc3f64b02a9541fd7257874b48db91c7c161157525b692f024bb2e8944",
+"size": 2303172
+},
+"_internal/PyQt5/Qt5/bin/MSVCP140.dll": {
+"hash": "88f55d86b50b0a7e55e71ad2d8f7552146ba26e927230daf2e26ad3a971973c5",
+"size": 590112
+},
+"_internal/PyQt5/Qt5/bin/MSVCP140_1.dll": {
+"hash": "446c48c1224c289bd3080087fe15d6759416d64f4136addf30086abd5415d83f",
+"size": 31728
+},
+"_internal/PyQt5/Qt5/bin/Qt5Core.dll": {
+"hash": "8d2ff4ce9096ddccc4f4cd62c2e41fc854cfd1b0d6e8d296645a7f5fd4ae565a",
+"size": 6023664
+},
+"_internal/PyQt5/Qt5/bin/Qt5DBus.dll": {
+"hash": "1aa70b106a10c86946e23caa9fc752dc16e29fbe803bba1f1ab30d1c63ee852a",
+"size": 436720
+},
+"_internal/PyQt5/Qt5/bin/Qt5Gui.dll": {
+"hash": "5e7d2d41b8b92a880e83b8cc0ca173f5da61218604186196787ee1600956be1e",
+"size": 7008240
+},
+"_internal/PyQt5/Qt5/bin/Qt5Network.dll": {
+"hash": "4ef341ae9302e793878020f0740b09b0f31cb380408a697f75c69fdbd20fc7a1",
+"size": 1340400
+},
+"_internal/PyQt5/Qt5/bin/Qt5PrintSupport.dll": {
+"hash": "783d4f1feb8dc0bc00acb8c094d6c1ab39ac6b5858874e60dd3d45677af4307a",
+"size": 317424
+},
+"_internal/PyQt5/Qt5/bin/Qt5Qml.dll": {
+"hash": "30035484c81590976627f8face9507caa8581a7dc7630cccf6a8d6de65cab707",
+"size": 3591664
+},
+"_internal/PyQt5/Qt5/bin/Qt5QmlModels.dll": {
+"hash": "51e4e5a5e91f78774c44f69b599fae4735277ef2918f7061778615cb5c4f6e81",
+"size": 438768
+},
+"_internal/PyQt5/Qt5/bin/Qt5Quick.dll": {
+"hash": "c81ad3c1111544064b1830c6f1aef3c1fd13b401546ab3b852d697c0f4d854b3",
+"size": 4148720
+},
+"_internal/PyQt5/Qt5/bin/Qt5Svg.dll": {
+"hash": "7348cfc6444438b8845fb3f59381227325d40ca2187d463e82fc7b8e93e38db5",
+"size": 330736
+},
+"_internal/PyQt5/Qt5/bin/Qt5WebSockets.dll": {
+"hash": "6b56f77da6f17880a42d2f9d2ec8b426248f7ab2196a0f55d37ade39e3878bc6",
+"size": 149488
+},
+"_internal/PyQt5/Qt5/bin/Qt5Widgets.dll": {
+"hash": "3788c669d4b645e5a576de9fc77fca776bf516d43c89143dc2ca28291ba14358",
+"size": 5498352
+},
+"_internal/PyQt5/Qt5/bin/VCRUNTIME140.dll": {
+"hash": "5e197a086b6a7711baa09afe4ea7c68f0e777b2ff33f1df25a21f375b7d9693a",
+"size": 101872
+},
+"_internal/PyQt5/Qt5/bin/VCRUNTIME140_1.dll": {
+"hash": "1f0f5f2ce671e0f68cf96176721df0e5e6f527c8ca9cfa98aa875b5a3816d460",
+"size": 44528
+},
+"_internal/PyQt5/Qt5/bin/d3dcompiler_47.dll": {
+"hash": "e994847e01a6f1e4cbdc5a864616ac262f67ee4f14db194984661a8d927ab7f4",
+"size": 4173928
+},
+"_internal/PyQt5/Qt5/bin/libEGL.dll": {
+"hash": "32092de077fd57b6ef355705ec46c6d21f6d72fbe3d3a5dd628f2a29185a96fa",
+"size": 25072
+},
+"_internal/PyQt5/Qt5/bin/libGLESv2.dll": {
+"hash": "50fad5605b3d57627848b3b84a744dfb6a045609b8236b04124f2234676758d8",
+"size": 3385328
+},
+"_internal/PyQt5/Qt5/bin/opengl32sw.dll": {
+"hash": "963641a718f9cae2705d5299eae9b7444e84e72ab3bef96a691510dd05fa1da4",
+"size": 20923392
+},
+"_internal/PyQt5/Qt5/plugins/generic/qtuiotouchplugin.dll": {
+"hash": "a9bffb0f3cd69cd775c328c916e46440fe80d99119faebc350c7ec51e3e57c41",
+"size": 68080
+},
+"_internal/PyQt5/Qt5/plugins/iconengines/qsvgicon.dll": {
+"hash": "42dde60befcf1d9f96b8366a9988626b97d7d0d829ebea32f756d6ecd9ea99a8",
+"size": 41968
+},
+"_internal/PyQt5/Qt5/plugins/imageformats/qgif.dll": {
+"hash": "36174dd4c5f37c5f065c7a26e0ac65c4c3a41fdc0416882af856a23a5d03bb9d",
+"size": 39408
+},
+"_internal/PyQt5/Qt5/plugins/imageformats/qicns.dll": {
+"hash": "f4a229a082d16f80016f366156a2b951550f1e9df6d4177323bbedd92a429909",
+"size": 45040
+},
+"_internal/PyQt5/Qt5/plugins/imageformats/qico.dll": {
+"hash": "1982a635db9652304131c9c6ff9a693e70241600d2ef22b354962aa37997de0b",
+"size": 38384
+},
+"_internal/PyQt5/Qt5/plugins/imageformats/qjpeg.dll": {
+"hash": "fb4e980cb5fafa8a4cd4239329aed93f7c32ed939c94b61fb2df657f3c6ad158",
+"size": 421360
+},
+"_internal/PyQt5/Qt5/plugins/imageformats/qsvg.dll": {
+"hash": "b3498f0a10ac4cb42cf7213db4944a34594ff36c78c50a0f249c9085d1b1ff39",
+"size": 32240
+},
+"_internal/PyQt5/Qt5/plugins/imageformats/qtga.dll": {
+"hash": "5b641dec81aec1cf7ac0cce9fc067bb642fbd32da138a36e3bdac3bb5b36c37a",
+"size": 31728
+},
+"_internal/PyQt5/Qt5/plugins/imageformats/qtiff.dll": {
+"hash": "825174429ced6b3dab18115dbc6c9da07bf5248c86ec1bd5c0dcaeca93b4c22d",
+"size": 390128
+},
+"_internal/PyQt5/Qt5/plugins/imageformats/qwbmp.dll": {
+"hash": "0f05969fb926a62a338782b32446ea3e28e4bfbffc0dbd25ed303fab3404abac",
+"size": 30192
+},
+"_internal/PyQt5/Qt5/plugins/imageformats/qwebp.dll": {
+"hash": "6e37acd0d357871f92b7fde7206c904c734caa02f94544df646957df8c4987af",
+"size": 510448
+},
+"_internal/PyQt5/Qt5/plugins/platforms/qminimal.dll": {
+"hash": "05d1e7364dd2a672df3ca44dd6fd85bed3d3dc239dcfe29bfb464f10b4daa628",
+"size": 844784
+},
+"_internal/PyQt5/Qt5/plugins/platforms/qoffscreen.dll": {
+"hash": "54097626faae718a4bc8e436c85b4ded8f8fb7051b2b9563a29aee4ed5c32b7b",
+"size": 754672
+},
+"_internal/PyQt5/Qt5/plugins/platforms/qwebgl.dll": {
+"hash": "9c3b2fa2383eeed92bb5810bdcf893ae30fa654a30b453ab2e49a95e1ccf1631",
+"size": 482288
+},
+"_internal/PyQt5/Qt5/plugins/platforms/qwindows.dll": {
+"hash": "3333ba244c97264e3bd19db5953efa80a6e47aaced9d337ac3287ec718162b85",
+"size": 1477104
+},
+"_internal/PyQt5/Qt5/plugins/platformthemes/qxdgdesktopportal.dll": {
+"hash": "e23fbc1bec6ceedfa9fd305606a460d9cac5d43a66d19c0de36e27632fddd952",
+"size": 68592
+},
+"_internal/PyQt5/Qt5/plugins/printsupport/windowsprintersupport.dll": {
+"hash": "c7a1bbf4ea6a74888e71f7199373c9920017199b41f624267ead151eb8cf99b6",
+"size": 55280
+},
+"_internal/PyQt5/Qt5/plugins/styles/qwindowsvistastyle.dll": {
+"hash": "d9b21182952682fe7ba63af1df24e23ace592c35b3f31eceef9f0eabeb5881b9",
+"size": 144368
+},
+"_internal/PyQt5/Qt5/translations/qt_ar.qm": {
+"hash": "a8a1b0d6f958e7366d1c856be61000106d3e7fc993fb931675369892b9002d0b",
+"size": 130
+},
+"_internal/PyQt5/Qt5/translations/qt_bg.qm": {
+"hash": "9e1ce4d91852352043d9191f1a992838f919cba7e2f2d9bb1161e494e8bf5f5e",
+"size": 153
+},
+"_internal/PyQt5/Qt5/translations/qt_ca.qm": {
+"hash": "171c7424b24d8502ab53cb3784ff34d8fcfae26557cf8af4dfddec6485acc2fe",
+"size": 153
+},
+"_internal/PyQt5/Qt5/translations/qt_cs.qm": {
+"hash": "3c0cbfd19490d67d1b3b9e944c3a4d9a9e7f87d7ae35e88d5d5a0077349b5b21",
+"size": 157
+},
+"_internal/PyQt5/Qt5/translations/qt_da.qm": {
+"hash": "b5036161ce808c728e5fda985f792db565831fd01cf00b282547790c037353a2",
+"size": 153
+},
+"_internal/PyQt5/Qt5/translations/qt_de.qm": {
+"hash": "5805b8ff3747849794e2d70661d737c69c15f1ae763c38e17084b1e5a81e9153",
+"size": 153
+},
+"_internal/PyQt5/Qt5/translations/qt_en.qm": {
+"hash": "9959b510b15d18937848ad13007e30459d2e993c67e564badbfc18f935695c85",
+"size": 16
+},
+"_internal/PyQt5/Qt5/translations/qt_es.qm": {
+"hash": "e25e43f046f61022ffe871a2f73c6a12edfc5c3efd958c0e019a721860a053b0",
+"size": 153
+},
+"_internal/PyQt5/Qt5/translations/qt_fa.qm": {
+"hash": "b292afb0763b8c7c30a5af7372bfc12d8a0d00bf3dd4a000715d9f576d9c1a39",
+"size": 293121
+},
+"_internal/PyQt5/Qt5/translations/qt_fi.qm": {
+"hash": "048ca42dce4faf5fc21d843576e3c6fd963146ecc78554e7e5f34d07f64fb213",
+"size": 117
+},
+"_internal/PyQt5/Qt5/translations/qt_fr.qm": {
+"hash": "8624033d849e670b12c9532337fcbf260f20848e044fee7787cfe2ac92be28db",
+"size": 153
+},
+"_internal/PyQt5/Qt5/translations/qt_gd.qm": {
+"hash": "49df855a004a17950338af3146466f6df4d5852410bd0b58ea80e0d0203a9d24",
+"size": 70
+},
+"_internal/PyQt5/Qt5/translations/qt_gl.qm": {
+"hash": "204a01ac7deb6b5bae193afecbd1e50d18c73bf7d94badeb2bbfdf6123c4ed93",
+"size": 323590
+},
+"_internal/PyQt5/Qt5/translations/qt_he.qm": {
+"hash": "c113d14e218d5402b616dabea27969c6f83852676468c5ef051dddefb3ee0235",
+"size": 83
+},
+"_internal/PyQt5/Qt5/translations/qt_help_ar.qm": {
+"hash": "222088c9752d1cc3bab985ef2dc77e5ae78578dce18a61ec15b39f02e588163d",
+"size": 8743
+},
+"_internal/PyQt5/Qt5/translations/qt_help_bg.qm": {
+"hash": "cbcdd1e0bbae332d80ddb0a286056f17c824fa28d353d7fdf12fc97d9f6fe054",
+"size": 10599
+},
+"_internal/PyQt5/Qt5/translations/qt_help_ca.qm": {
+"hash": "ecd4283a660f2cf72849b323810d7eadd063120b6f561e05aa1243a5b280946a",
+"size": 7444
+},
+"_internal/PyQt5/Qt5/translations/qt_help_cs.qm": {
+"hash": "4ac56fc63e400943bab13f1d4c418502138908e1d488c24aee6131d3d17552aa",
+"size": 15297
+},
+"_internal/PyQt5/Qt5/translations/qt_help_da.qm": {
+"hash": "6bb092552a398687119f6d52145f04bf8373977446d8f00c0dcbd56b96829f0f",
+"size": 4795
+},
+"_internal/PyQt5/Qt5/translations/qt_help_de.qm": {
+"hash": "9962523fbae9f1e4c3b5c3c16860d059291cb30dc5ebe5a5eda4c836a03fed1e",
+"size": 7570
+},
+"_internal/PyQt5/Qt5/translations/qt_help_en.qm": {
+"hash": "9959b510b15d18937848ad13007e30459d2e993c67e564badbfc18f935695c85",
+"size": 16
+},
+"_internal/PyQt5/Qt5/translations/qt_help_es.qm": {
+"hash": "fd16b279f8cf69077f75e94d90c9c07a2afff3948a579e3789f5ffb5e5f4202d",
+"size": 10704
+},
+"_internal/PyQt5/Qt5/translations/qt_help_fr.qm": {
+"hash": "687e351c062f688aaff6cf05218d6017b80b1a1b4238d1d30250a55ee41c5fed",
+"size": 10922
+},
+"_internal/PyQt5/Qt5/translations/qt_help_gl.qm": {
+"hash": "7399a248609974773f60866c87b78ea7dfbc4f750313d692f7886cd763883c9f",
+"size": 10891
+},
+"_internal/PyQt5/Qt5/translations/qt_help_hu.qm": {
+"hash": "70f33b569c2942f41c6d634ea6a61cb8d80eb2c7011bad48ef6dbae9677960d5",
+"size": 10284
+},
+"_internal/PyQt5/Qt5/translations/qt_help_it.qm": {
+"hash": "316fe8d0815e2b4b396895beb38ef1a40431915b5e054df80f4c0cd556f26e4b",
+"size": 10612
+},
+"_internal/PyQt5/Qt5/translations/qt_help_ja.qm": {
+"hash": "ae603b2c0d434d40cde433ffcba65f9ee27978a9e19316007be7fe782a5b8b47",
+"size": 7917
+},
+"_internal/PyQt5/Qt5/translations/qt_help_ko.qm": {
+"hash": "f11c64694e8e34e1d2c46c1a1d15d6ba9f2db7b61de4fdf54eca5ab977c3e052",
+"size": 5708
+},
+"_internal/PyQt5/Qt5/translations/qt_help_pl.qm": {
+"hash": "cc6cb4d8c54086224672f2e49e623c8cb7c0c1cd65b8d5ecd42fc9ba3a6065bd",
+"size": 9673
+},
+"_internal/PyQt5/Qt5/translations/qt_help_ru.qm": {
+"hash": "557b644e6da5f1ec720ef93965617087e4d1f40b2494cc5aa524cf3796108de7",
+"size": 7288
+},
+"_internal/PyQt5/Qt5/translations/qt_help_sk.qm": {
+"hash": "f41e33e1d790bd0d3eb180f1f875bc191fe74773628f25c2cad95e1402e66867",
+"size": 10388
+},
+"_internal/PyQt5/Qt5/translations/qt_help_sl.qm": {
+"hash": "2ec955e662407ebcd8dcdae5aaa21e4108e0b5b0aee0e9db712c27072943535f",
+"size": 10363
+},
+"_internal/PyQt5/Qt5/translations/qt_help_tr.qm": {
+"hash": "ebdeca0cfee7a9441deb800babfd97c63bc4e421da885c55b3bd49725ebacd25",
+"size": 4629
+},
+"_internal/PyQt5/Qt5/translations/qt_help_uk.qm": {
+"hash": "497cfc473684692ee44d7a3795e8fb2270c57069fd9eb98a615dd29ab9be8a7c",
+"size": 9750
+},
+"_internal/PyQt5/Qt5/translations/qt_help_zh_CN.qm": {
+"hash": "c02aaa20923f18addab520be5cb84efd4c723396bdc24b4c9a72d406f101c7b4",
+"size": 6441
+},
+"_internal/PyQt5/Qt5/translations/qt_help_zh_TW.qm": {
+"hash": "3697f1660d7f2ac9b37ac33cd1c7ecae08adbd26710e7e0076497ccddc8bc830",
+"size": 9301
+},
+"_internal/PyQt5/Qt5/translations/qt_hu.qm": {
+"hash": "bb246aabd501e14ced8b1ffc1369e3d5d26567aae62b3ead4d94c22fb77c3471",
+"size": 146
+},
+"_internal/PyQt5/Qt5/translations/qt_it.qm": {
+"hash": "9117aac2d07bc86dfa55a29b8825ed27c7093300fcc90e143e135e00e85f09d7",
+"size": 153
+},
+"_internal/PyQt5/Qt5/translations/qt_ja.qm": {
+"hash": "23457ce8e44e233c6f85d56a4ee6a2cecd87c9c7bdde6d8b8a925902eed1cd9c",
+"size": 146
+},
+"_internal/PyQt5/Qt5/translations/qt_ko.qm": {
+"hash": "4cc1af37e771f0a43898849cff2cd42a820451b8d2b2e88931031629d781db05",
+"size": 146
+},
+"_internal/PyQt5/Qt5/translations/qt_lt.qm": {
+"hash": "47eb5f97467df769261421d54a5bea1131c9fb9b6388791d38bb6574335b64bf",
+"size": 165383
+},
+"_internal/PyQt5/Qt5/translations/qt_lv.qm": {
+"hash": "03467738042a15676e504ba02cb326dcdb773b171fada3cd62b7a0e0564314a0",
+"size": 89
+},
+"_internal/PyQt5/Qt5/translations/qt_pl.qm": {
+"hash": "bd7dd0c2cab119a973dc10c3bff7499d9728b928b541f86056921b30c8db78e6",
+"size": 161
+},
+"_internal/PyQt5/Qt5/translations/qt_pt.qm": {
+"hash": "2c1e7bbf5168a64b43752dd4c547601c0bde6d610f8671fa3e3af38597e84783",
+"size": 70334
+},
+"_internal/PyQt5/Qt5/translations/qt_ru.qm": {
+"hash": "6492b267608c6fb76907bd8fcfc8f1ef57e9f4ebbc2e81aca81715a88388f94a",
+"size": 164
+},
+"_internal/PyQt5/Qt5/translations/qt_sk.qm": {
+"hash": "b6adffd889ff96bf195cb997327e7d7005a815cad67823fa6915a19c2d9bb668",
+"size": 157
+},
+"_internal/PyQt5/Qt5/translations/qt_sl.qm": {
+"hash": "c44e0313a9414cc0e490b65b0c036fa11bca959353b228886547bc2c8492034f",
+"size": 228428
+},
+"_internal/PyQt5/Qt5/translations/qt_sv.qm": {
+"hash": "4b4b6ff7fd237c9da0301b4946132e68653d15eb5faf38e4c5fbfebb12dd97f7",
+"size": 65851
+},
+"_internal/PyQt5/Qt5/translations/qt_tr.qm": {
+"hash": "f574a2cfd4715885c3dbdf5ae60995252673bd94fdaa9586f7e0586f6c1ac0ee",
+"size": 110
+},
+"_internal/PyQt5/Qt5/translations/qt_uk.qm": {
+"hash": "f1621e680e1642f9463e4b07e7e78b50f9a7bdb7c321d7302039cb3405cbdea4",
+"size": 164
+},
+"_internal/PyQt5/Qt5/translations/qt_zh_CN.qm": {
+"hash": "28cde75d7b32c81fef1d4630c37b79a61dec24b357632ff00d6365a57d8be43b",
+"size": 117347
+},
+"_internal/PyQt5/Qt5/translations/qt_zh_TW.qm": {
+"hash": "751ecda0c33e061d91241268357fbd2f6b7f70a1116e714f28d22efd61ec7a1a",
+"size": 141
+},
+"_internal/PyQt5/Qt5/translations/qtbase_ar.qm": {
+"hash": "e03fe68d83201543698fd7fe267dd5dfc5bfd195147e74ff2f19ac3491401263",
+"size": 160017
+},
+"_internal/PyQt5/Qt5/translations/qtbase_bg.qm": {
+"hash": "e448ac9e3f16c29eb27af3012efe21052daa78fabfb34cd6dff2f69ee3bd3cdb",
+"size": 165337
+},
+"_internal/PyQt5/Qt5/translations/qtbase_ca.qm": {
+"hash": "52e94fcc9490889b55812c5433d009b44bdc2dc3170eb55b1af444ef4aae1d7f",
+"size": 210159
+},
+"_internal/PyQt5/Qt5/translations/qtbase_cs.qm": {
+"hash": "03028b42df5479270371e4c3bdc7df2f56cbbe6dda956a2864ac6f6415861fe8",
+"size": 174701
+},
+"_internal/PyQt5/Qt5/translations/qtbase_da.qm": {
+"hash": "7d1e5ca3310b54d104c19bf2abd402b38e584e87039a70e153c4a9af74b25c22",
+"size": 181387
+},
+"_internal/PyQt5/Qt5/translations/qtbase_de.qm": {
+"hash": "553c046835db9adef15954fa9a576625366ba8bfd16637038c4bcd28e5ebace1",
+"size": 220467
+},
+"_internal/PyQt5/Qt5/translations/qtbase_en.qm": {
+"hash": "9959b510b15d18937848ad13007e30459d2e993c67e564badbfc18f935695c85",
+"size": 16
+},
+"_internal/PyQt5/Qt5/translations/qtbase_es.qm": {
+"hash": "4ffda56ba3bb5414ab0482d1dde64a6f226e3488f6b7f3f11a150e01f53fa4c8",
+"size": 165170
+},
+"_internal/PyQt5/Qt5/translations/qtbase_fi.qm": {
+"hash": "e47fe13713e184d07fa4495dde0c589b0e8f562e91574a3558a9363443a4fa72",
+"size": 179941
+},
+"_internal/PyQt5/Qt5/translations/qtbase_fr.qm": {
+"hash": "edb32a933cef376a2636634e14e2977ced6284e4aa9a4ac7e2292f9ca54c384a",
+"size": 166167
+},
+"_internal/PyQt5/Qt5/translations/qtbase_gd.qm": {
+"hash": "63b439dd44139aa3aed54c2ebe03fa9bc77f22c14ed8fba8eff2608445bb233d",
+"size": 189580
+},
+"_internal/PyQt5/Qt5/translations/qtbase_he.qm": {
+"hash": "e1ebca16afe8994356f81ca007fbdb9ddf865842010fe908923d873b687cad3f",
+"size": 138690
+},
+"_internal/PyQt5/Qt5/translations/qtbase_hu.qm": {
+"hash": "c61b67bb9d1e84f0ab0792b6518fe055414a68e44d0c7bc7c862773800fa8299",
+"size": 160494
+},
+"_internal/PyQt5/Qt5/translations/qtbase_it.qm": {
+"hash": "7c7dc8b45bf4e41fec60021ab13d9c7655be007b8123db8d7537a119eb64a366",
+"size": 161172
+},
+"_internal/PyQt5/Qt5/translations/qtbase_ja.qm": {
+"hash": "cba382acc44d3680d400f2c625de93d0c4bd72a90102769edfd1fe91cb9b617b",
+"size": 129911
+},
+"_internal/PyQt5/Qt5/translations/qtbase_ko.qm": {
+"hash": "0179ed1b136e1cb3f583351eaa2c545ba3d83a6ee3f82c32505926a1a5f5f183",
+"size": 156799
+},
+"_internal/PyQt5/Qt5/translations/qtbase_lv.qm": {
+"hash": "846e047573ae40c83671c3ba7f73e27efc24b98c82701da0df9973e574178bb2",
+"size": 153608
+},
+"_internal/PyQt5/Qt5/translations/qtbase_pl.qm": {
+"hash": "ce99032a3b0bf8abad758895cc22837088ead99fd2d2514e2d180693081cfe57",
+"size": 162982
+},
+"_internal/PyQt5/Qt5/translations/qtbase_ru.qm": {
+"hash": "3da6605668f9178d11a838c4515478084dcfb4f9cf22f99d7a92b492db9c224b",
+"size": 203767
+},
+"_internal/PyQt5/Qt5/translations/qtbase_sk.qm": {
+"hash": "d586ae2c314074cf398417fdecb40709d5478dfeb0a67c2fe60d509ee9b59ed7",
+"size": 125763
+},
+"_internal/PyQt5/Qt5/translations/qtbase_tr.qm": {
+"hash": "6a0bf6e70e7920c2b193e76e92f78f315936955d3b06ac039d917f2e06c43281",
+"size": 194487
+},
+"_internal/PyQt5/Qt5/translations/qtbase_uk.qm": {
+"hash": "51b8ff55b37dc5907d637a8ddda12fbe816852b0244c74eb4f0fb84867a786e0",
+"size": 158274
+},
+"_internal/PyQt5/Qt5/translations/qtbase_zh_TW.qm": {
+"hash": "085d29eaf9bbb788b2f2503d74a1ef963a9411ceb600441254ce49a120e1ab63",
+"size": 127849
+},
+"_internal/PyQt5/QtCore.pyd": {
+"hash": "d6e45fd8c3b3f93f52c4d1b6f9e3ee220454a73f80f65f3d70504bd55415ea37",
+"size": 2483712
+},
+"_internal/PyQt5/QtGui.pyd": {
+"hash": "a9408e3b15ff3030f0e9acb3429000d253d3bb7206f750091a7130325f6d0d72",
+"size": 2494976
+},
+"_internal/PyQt5/QtPrintSupport.pyd": {
+"hash": "fe028e8af3623ec0809c46c6a1324746a710fe73bd5249724bd91a195565288f",
+"size": 259072
+},
+"_internal/PyQt5/QtSvg.pyd": {
+"hash": "273c667aaeeb15caab83084fd7f2477b97a1d1e585772f2f2cfbed1b4135be3b",
+"size": 118272
+},
+"_internal/PyQt5/QtWidgets.pyd": {
+"hash": "a1e97a2ab434c6ae5e56491c60172e59cdcce42960734e8bdf5d851b79361071",
+"size": 5144576
+},
+"_internal/PyQt5/sip.cp311-win_amd64.pyd": {
+"hash": "8e4bfd04e0275bf4fb59173228b88a6ee023cd6fce7f38fc9380a26a78aa53d4",
+"size": 124416
+},
+"_internal/VCRUNTIME140.dll": {
+"hash": "4d292623516f65c80482081e62d5dadb759dc16e851de5db24c3cbb57b87db83",
+"size": 119192
+},
+"_internal/VCRUNTIME140_1.dll": {
+"hash": "a113f192195f245f17389e6ecbed8005990bcb2476ddad33f7c4c6c86327afe5",
+"size": 49528
+},
+"_internal/_bz2.pyd": {
+"hash": "00b8ca9a338d2b47285c9e56d6d893db2a999b47216756f18439997fb80a56e3",
+"size": 84760
+},
+"_internal/_ctypes.pyd": {
+"hash": "c148292328f0aab7863af82f54f613961e7cb95b7215f7a81cafaf45bd4c42b7",
+"size": 124696
+},
+"_internal/_decimal.pyd": {
+"hash": "980a63f2b39cf16910f44384398e25f24482346a482addb00de42555b17d4278",
+"size": 255768
+},
+"_internal/_elementtree.pyd": {
+"hash": "02e30b6a2bee5be5336e40a9c89575603051bde86f9c9cdc78b7fa7d9b7bd1f0",
+"size": 128792
+},
+"_internal/_hashlib.pyd": {
+"hash": "87dd0c858620287454fd6d31d52b6a48eddbb2a08e09e8b2d9fdb0b92200d766",
+"size": 65304
+},
+"_internal/_lzma.pyd": {
+"hash": "f5e01b516c2c23035f7703e23569dec26c5616c05a929b2580ae474a5c6722c5",
+"size": 159512
+},
+"_internal/_socket.pyd": {
+"hash": "a19e3c7c03ef1b5625790b1c9c42594909311ab6df540fbf43c6aa93300ab166",
+"size": 79640
+},
+"_internal/_ssl.pyd": {
+"hash": "ba5388d6a6557d431e086734a3323621dc447f63ba299b0a815e5837cf869678",
+"size": 178456
+},
+"_internal/_uuid.pyd": {
+"hash": "e6aa7f1637e211251c9d6f467203b2b6d85e5bc2d901699f2a55af637fa89250",
+"size": 25368
+},
+"_internal/assets/LOGO.png": {
+"hash": "f12cfc0557cc868bb076a5676d26d3d70a05e85f5b0204c222ca97b5e091a4be",
+"size": 14126
+},
+"_internal/assets/LOGO_icon.ico": {
+"hash": "18e66165fb031e0c6a52b5a0a0cb753fcda993251f633232b806db9513c01366",
+"size": 26827
+},
+"_internal/assets/LOGO_icon.png": {
+"hash": "f07989bea878c2df9dd83ad46b83d1c4995e61d990c342b2d940113b2a6a0303",
+"size": 16604
+},
+"_internal/assets/mmsmart_logo.ico": {
+"hash": "135395b5a787bcded88c1363adb1687ba13221cb5846375ae6c64fe0987f5893",
+"size": 37439
+},
+"_internal/assets/mmsmart_logo.png": {
+"hash": "599d6fb251d5356a9283dbf1d85a1c64aa6f62bf1b394bd06d78f5ab2c41201e",
+"size": 8276
+},
+"_internal/base_library.zip": {
+"hash": "4d62e7386d87cee678ec2135e6933b1ae239540b0aa013d9e52bbe423c02c03f",
+"size": 1443565
+},
+"_internal/libcrypto-3.dll": {
+"hash": "05fe080eab7fc535c51e10c1bd76a2f3e6217f9c91a25034774588881c3f99de",
+"size": 5191960
+},
+"_internal/libffi-8.dll": {
+"hash": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a",
+"size": 39696
+},
+"_internal/libssl-3.dll": {
+"hash": "2e9fbcd8f7fdc13a5179533239811456554f2b3aa2fb10e1b17be0df81c79006",
+"size": 787224
+},
+"_internal/pyexpat.pyd": {
+"hash": "c7c7564f7f874fb660a46384980a2cf28bc3e245ca83628a197ccf861eab5560",
+"size": 199448
+},
+"_internal/python3.dll": {
+"hash": "db84bc052cfb121fe4db36242ba5f1d2c031b600ef5d8d752cf25b7c02b6bac6",
+"size": 67352
+},
+"_internal/python311.dll": {
+"hash": "0817a2a657a24c0d5fbb60df56960f42fc66b3039d522ec952dab83e2d869364",
+"size": 5800216
+},
+"_internal/select.pyd": {
+"hash": "bae0974390945520eb99ab32486c6a964691f8f4a028ac408d98fa8fb0db7d90",
+"size": 30488
+},
+"_internal/unicodedata.pyd": {
+"hash": "37c68617fa02a2cadced17ef724e2d450ef12a8a37215da789a4679fde1c5c02",
+"size": 1140504
+}
+}
